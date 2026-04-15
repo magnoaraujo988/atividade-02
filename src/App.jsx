@@ -88,7 +88,7 @@ function App() {
         </section>
 
         <section id="contato">
-          <h2>Envie uma mensagem</h2>
+          <h2>Contato</h2>
           <FormularioContato />
         </section>
 
